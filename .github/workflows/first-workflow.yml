@@ -1,0 +1,18 @@
+# Name of the workflow
+name: First Workflow
+# Event that will trigger the workflow.workflow_dispatch will be manually triggered.
+on:
+  workflow_dispatch
+# Define
+jobs :
+  First_Job:
+# Define the execution environment
+    runs-on:
+      ubuntu-latest
+    steps:
+      - name: Print Greeting
+        run: echo "Hello World!"
+      - name: Print Goodbye
+        run: echo "Done!Bye"
+      
+    
